@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bakht Sanan Khan</title>
+<meta name="claude:search" content="Personal portfolio website of Bakht Sanan Khan, a front end web developer. Shows two rental property websites, services, a short intro video, background and contact links. Bold yellow and blue one-page site.">
+<meta name="description" content="Bakht Sanan Khan builds front end websites for rental homes and small businesses, with security in mind. Based in Pakistan, working worldwide.">
+<meta property="og:title" content="Bakht Sanan Khan, front end web developer">
+<meta property="og:description" content="Clean, fast websites for rental homes and small businesses.">
+<link rel="icon" href="assets/bakht.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gabarito:wght@600;700&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#15130d);--ink:light-dark(#1d1a12,#f6f1e4);--soft:light-dark(#5a5445,#bdb5a2);--line:light-dark(#ddd8ca,#3b372b);--sun:#ffce47;--blue:#1c3fc4;--link:light-dark(#1c3fc4,#a9bbff)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{background:var(--bg);color:var(--ink);font:17px/1.6 Figtree,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Gabarito,"Segoe UI",sans-serif;line-height:1.08;text-wrap:balance}
+h1{font-size:clamp(38px,5.2vw,64px)}h2{font-size:clamp(30px,3.6vw,42px)}h3{font-size:23px}
+img,video{display:block;max-width:100%;height:auto}
+a{color:var(--link)}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.band{padding:clamp(48px,6vw,88px) max(5vw,18px,calc((100vw - 1200px)/2))}
+.sun{background:var(--sun);color:#1d1a12}
+.blue{background:var(--blue);color:#fff}
+.btn{display:inline-flex;align-items:center;min-height:50px;padding:8px 26px;border-radius:8px;font-weight:600;text-decoration:none;background:var(--blue);color:#fff}
+.btn:hover{background:#142f97}
+.btn.plain{background:none;color:inherit;box-shadow:inset 0 0 0 2px currentColor}
+.row{display:flex;flex-wrap:wrap;gap:12px}
+nav{display:flex;flex-wrap:wrap;align-items:center;gap:4px 26px;padding:16px max(5vw,18px,calc((100vw - 1200px)/2))}
+nav b{font:700 21px Gabarito,sans-serif;margin-right:auto}
+nav a{color:inherit;font-weight:600;text-decoration:none;padding:10px 0}nav a:hover{text-decoration:underline}
+.hero{display:grid;grid-template-columns:1.1fr 1fr;align-items:end;gap:clamp(24px,5vw,72px);padding-top:clamp(20px,3vw,40px);padding-bottom:0}
+.hero div{padding-bottom:clamp(40px,6vw,88px);align-self:center}
+.hero p{font-size:20px;max-width:32em;margin:20px 0 28px}
+.hero img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:280px 280px 0 0}
+.site{display:grid;grid-template-columns:1.7fr 1fr;gap:clamp(20px,4vw,56px);align-items:center;margin-top:44px}
+.site:nth-of-type(even){grid-template-columns:1fr 1.7fr}.site:nth-of-type(even) figure{order:2}
+figure img{width:100%;border-radius:10px;border:1px solid var(--line)}
+.site p{margin:12px 0}
+ul{padding-left:1.2em}li{margin:5px 0}
+.three{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(20px,3vw,44px);margin-top:32px}
+.three p{margin-top:8px}
+.two{display:grid;grid-template-columns:1fr 1.5fr;gap:clamp(24px,5vw,72px);align-items:center}
+.two p{margin:16px 0}
+video{width:100%;aspect-ratio:16/9;border-radius:10px;background:#101820}
+dl{display:grid;grid-template-columns:minmax(0,15em) 1fr;margin-top:28px;border-top:1px solid var(--line)}
+dt,dd{padding:16px 0;border-bottom:1px solid var(--line)}dt{font-weight:600;padding-right:20px}dd{color:var(--soft)}
+.end p{font-size:20px;max-width:36em;margin:16px 0 28px}
+footer{padding:24px max(5vw,18px,calc((100vw - 1200px)/2));color:var(--soft);font-size:15px}
+@media(max-width:760px){.hero,.site,.site:nth-of-type(even),.two,.three{grid-template-columns:1fr}.site:nth-of-type(even) figure{order:0}.hero div{padding-bottom:0}.hero img{max-width:420px;margin:auto}dl{grid-template-columns:1fr}dt{border:0;padding-bottom:0}dd{padding-top:2px}nav b{width:100%}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="sun">
+<nav aria-label="Main"><b>Bakht Sanan Khan</b><a href="#work">Work</a><a href="#services">Services</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+<div class="band hero">
+<div>
+<h1>I build websites for rental homes and small businesses</h1>
+<p>Clean, fast front end sites that work well on phones and computers, built by a developer who also studies cybersecurity.</p>
+<span class="row"><a class="btn" href="https://www.fiverr.com/sanankhan120">Hire me on Fiverr</a><a class="btn plain" href="#work">See my work</a></span>
+</div>
+<img src="assets/bakht.jpg" width="800" height="800" alt="Portrait of Bakht Sanan Khan">
+</div>
+</header>
+<main>
+<section class="band" id="work">
+<h2>Two rental sites I have built</h2>
+<article class="site">
+<figure><img src="assets/ebstad-luxe.jpg" width="1350" height="567" alt="Ebstad Luxe home page with a booking search bar"></figure>
+<div><h3>Ebstad Luxe</h3><p>A site for a furnished three-bedroom home in Waterloo, Ontario.</p>
+<ul><li>Search by dates and guests on the first screen</li><li>Links to Airbnb, Booking.com and Vrbo</li><li>WhatsApp chat button</li></ul></div>
+</article>
+<article class="site">
+<figure><img src="assets/viora-hosting.jpg" width="1350" height="567" loading="lazy" alt="Viora Hosting home page with a list your property button"></figure>
+<div><h3>Viora Hosting</h3><p>A site for a company that manages Airbnb homes for owners across Canada.</p>
+<ul><li>One clear action: list your property</li><li>Guest ratings shown beside the headline</li><li>Question and WhatsApp chat buttons</li></ul></div>
+</article>
+</section>
+<section class="band blue" id="services">
+<h2>What I can build for you</h2>
+<div class="three">
+<div><h3>Rental property sites</h3><p>Photos, property details, date search and links to your booking platforms.</p></div>
+<div><h3>Small business sites</h3><p>Your services, your story and an easy way for customers to contact you.</p></div>
+<div><h3>Landing pages and portfolios</h3><p>One focused page for a product or an offer, or a home for your own work.</p></div>
+</div>
+</section>
+<section class="band two" id="video">
+<div><h2>Meet me in 25 seconds</h2><p>What I build, how I use AI tools, and why I test the work myself.</p></div>
+<video controls preload="none" playsinline poster="assets/intro-poster.jpg" src="assets/intro.mp4">Your browser cannot play this video.</video>
+</section>
+<section class="band" id="about">
+<h2>Web development with a security background</h2>
+<dl>
+<dt>Front end</dt><dd>HTML, CSS and JavaScript. Web development at E-Triangle Automation, where I first interned in 2025.</dd>
+<dt>Security internship</dt><dd>truID, 2026. ISO 27001 gap assessments, security policies and monitoring with Wazuh.</dd>
+<dt>Education</dt><dd>Studying Cyber Security at Pak-Austria Fachhochschule: Institute of Applied Sciences and Technology.</dd>
+<dt>Certificates</dt><dd>TryHackMe Cyber Security 101, Jr Penetration Tester and Web Fundamentals. LetsDefend SOC Analyst path.</dd>
+<dt>Community</dt><dd>Deputy Secretary General, Cybersec Society PAF-IAST.</dd>
+</dl>
+</section>
+<section class="band sun end" id="contact">
+<h2>Tell me about your project</h2>
+<p>Send me your idea. I will tell you what I can do, how long it will take and what it will cost.</p>
+<span class="row"><a class="btn" href="https://www.fiverr.com/sanankhan120">Message me on Fiverr</a><a class="btn plain" href="https://www.linkedin.com/in/bakht-sanan-khan-b25b50302/">Connect on LinkedIn</a></span>
+</section>
+</main>
+<footer>Bakht Sanan Khan, Pakistan</footer>
+</body>
+</html>
